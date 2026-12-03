@@ -37,6 +37,25 @@ guru@archlinux ─────────────────────�
  - Favorite Projects:...... Launch, Gitxplain, LinuxTV, Linutil
 ```
 </table>
+
+<p align="center">
+  <a href="https://gitshine.com/stats/guruswarupa">
+    <img src="https://gitshine.com/card/guruswarupa" width="100%" alt="GitHub Stats" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/guruswarupa">
+    <img src="https://gitshine.com/card/guruswarupa?layout=achievements" width="100%" alt="Guru Swarupa's GitHub Achievements" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://gitshine.com/stats/guruswarupa#badges">
+    <img src="https://gitshine.com/badges/guruswarupa" alt="Guru Swarupa's GitHub Badges" />
+  </a>
+</p>
+
 <p align="center">
   <a href="https://www.instagram.com/guruswrp" target="_blank">
     <img src="https://cdn.simpleicons.org/instagram/808080" width="30" height="30" alt="Instagram" />
