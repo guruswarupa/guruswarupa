@@ -40,7 +40,7 @@ guru@archlinux ─────────────────────�
 
 <p align="center">
   <a href="https://gitshine.com/stats/guruswarupa">
-    <img src="https://gitshine.com/card/guruswarupa" width="100%" alt="GitHub Stats" />
+    <img src="https://gitshine.com/card/guruswarupa?layout=city" width="100%" alt="GitHub Stats" />
   </a>
 </p>
 
